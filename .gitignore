@@ -1,0 +1,15 @@
+# PySpark / Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dados (Apenas estrutura, sem dados reais)
+data/raw/*
+!data/raw/.gitkeep
+data/delta/*
+!data/delta/.gitkeep
+
+# Spark Temp
+spark-warehouse/
+metastore_db/
+derby.log
