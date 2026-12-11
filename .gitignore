@@ -3,11 +3,11 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Dados (Apenas estrutura, sem dados reais)
+# Dados (recriados pelo pipeline)
 data/raw/*
 !data/raw/.gitkeep
-data/delta/*
-!data/delta/.gitkeep
+data/lake/*
+!data/lake/.gitkeep
 
 # Spark Temp
 spark-warehouse/

@@ -1,0 +1,7 @@
+problema,ocorrencias,tratamento
+Atributos em formato longo (linhas por criatura),8106,Pivot para 6 colunas; checado que toda criatura tem os 6 atributos
+"Tipos cadastrados sem nenhuma criatura ('stellar', 'unknown', 'shadow')",3,Fora das análises de tipo
+"Formas alternativas misturadas às espécies (mega, gigamax, regionais...)",326,Marcadas em 'forma'; análises de geração e tipo usam só a forma padrão
+Criaturas sem experiência base,49,Coluna não usada nas métricas
+Fator de eficácia em escala 0–200 (ex.: 200 = dano dobrado),324,"Convertido para multiplicador (2,0 / 0,5 / 0)"
+Criaturas sem atributos ou sem tipo,0,Nenhuma; checado a cada execução
